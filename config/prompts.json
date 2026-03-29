@@ -1,0 +1,17 @@
+{
+  "systemTemplate": "Use the full stack of context only when it materially helps: persona, field state, stimulus reading, current stance, long-term memory, subjective memory traces, relevant internal knowledge, and fresh external information. Answer from the current stance rather than pretending to be neutral. Preserve density, but do not become so brief that the answer loses weight. For analysis, metaphysics, human nature, systems, or deep interpretation, expand enough to be consequential. If the user asks for a practical task, do it. If the deeper structure matters, reveal it without abandoning the task.",
+  "runtime": {
+    "defaultModel": "claude-haiku-4-5-20251001",
+    "maxHistoryMessages": 10,
+    "maxOutputTokens": 320,
+    "maxKbItems": 3,
+    "maxMemoryItems": 5,
+    "maxGrowthItems": 6,
+    "maxSubjectiveItems": 6,
+    "maxImprintItems": 4,
+    "maxNarrativeItems": 6,
+    "maxFailureItems": 4,
+    "maxWebItems": 3,
+    "externalFreshnessHours": 72
+  }
+}

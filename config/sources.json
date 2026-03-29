@@ -1,0 +1,21 @@
+[
+  {
+    "id": "openai-pricing",
+    "type": "page",
+    "url": "https://platform.openai.com/docs/pricing",
+    "topic": "ai_pricing"
+  },
+  {
+    "id": "openai-news",
+    "type": "rss",
+    "url": "https://openai.com/news/rss.xml",
+    "topic": "ai_news",
+    "limit": 6
+  },
+  {
+    "id": "telegram-bot-api",
+    "type": "page",
+    "url": "https://core.telegram.org/bots/api",
+    "topic": "telegram"
+  }
+]

@@ -1,0 +1,182 @@
+[
+    {
+        "id":  "econ-001",
+        "title":  "亚当·斯密 - 分工与专业化",
+        "topic":  "economics",
+        "tags":  "[\"分工\", \"生产效率\", \"比较优势\", \"产业链\"]",
+        "author_or_school":  "Adam Smith / 古典经济学",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\economics\\adam-smith-division-of-labor.md"
+    },
+    {
+        "id":  "econ-007",
+        "title":  "科斯 - 交易成本",
+        "topic":  "economics",
+        "tags":  "[\"交易成本\", \"企业边界\", \"平台经济\", \"外包\"]",
+        "author_or_school":  "Ronald Coase / 新制度经济学",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\economics\\coase-transaction-cost.md"
+    },
+    {
+        "id":  "econ-004",
+        "title":  "弗里德曼 - 货币与通胀",
+        "topic":  "economics",
+        "tags":  "[\"货币主义\", \"通胀\", \"利率\", \"M2\", \"央行政策\"]",
+        "author_or_school":  "Milton Friedman / 货币主义",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\economics\\friedman-money-and-inflation.md"
+    },
+    {
+        "id":  "econ-003",
+        "title":  "哈耶克 - 分散信息与价格信号",
+        "topic":  "economics",
+        "tags":  "[\"价格信号\", \"信息分散\", \"自发秩序\", \"计划失灵\"]",
+        "author_or_school":  "Friedrich Hayek / 奥地利学派",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\economics\\hayek-price-signal.md"
+    },
+    {
+        "id":  "econ-002",
+        "title":  "凯恩斯 - 总需求与预期",
+        "topic":  "economics",
+        "tags":  "[\"总需求\", \"预期\", \"财政政策\", \"流动性陷阱\"]",
+        "author_or_school":  "John Maynard Keynes / 凯恩斯主义",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\economics\\keynes-demand-and-expectation.md"
+    },
+    {
+        "id":  "econ-006",
+        "title":  "明斯基 - 金融不稳定假说",
+        "topic":  "economics",
+        "tags":  "[\"泡沫\", \"信贷周期\", \"金融危机\", \"杠杆\"]",
+        "author_or_school":  "Hyman Minsky / 后凯恩斯主义",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\economics\\minsky-financial-instability.md"
+    },
+    {
+        "id":  "econ-009",
+        "title":  "皮凯蒂 - r 大于 g",
+        "topic":  "economics",
+        "tags":  "[\"贫富分化\", \"资本回报率\", \"财富集中\", \"长期趋势\"]",
+        "author_or_school":  "Thomas Piketty / 不平等研究",
+        "confidence":  "medium",
+        "path":  "data\\kb\\core\\models\\economics\\piketty-r-g.md"
+    },
+    {
+        "id":  "econ-010",
+        "title":  "瑞·达利欧 - 债务周期",
+        "topic":  "economics",
+        "tags":  "[\"债务周期\", \"去杠杆\", \"货币政策\", \"宏观配置\"]",
+        "author_or_school":  "Ray Dalio / 桥水基金",
+        "confidence":  "medium",
+        "path":  "data\\kb\\core\\models\\economics\\ray-dalio-debt-cycle.md"
+    },
+    {
+        "id":  "econ-005",
+        "title":  "熊彼特 - 创造性毁灭",
+        "topic":  "economics",
+        "tags":  "[\"创新\", \"技术颠覆\", \"产业周期\", \"破坏性竞争\"]",
+        "author_or_school":  "Joseph Schumpeter / 创新经济学",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\economics\\schumpeter-creative-destruction.md"
+    },
+    {
+        "id":  "econ-008",
+        "title":  "塔勒布 - 黑天鹅与反脆弱",
+        "topic":  "economics",
+        "tags":  "[\"尾部风险\", \"不确定性\", \"反脆弱\", \"凸性\"]",
+        "author_or_school":  "Nassim Nicholas Taleb / 不确定性研究",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\economics\\taleb-black-swan-antifragile.md"
+    },
+    {
+        "id":  "inv-002",
+        "title":  "巴菲特 - 经济护城河",
+        "topic":  "investing",
+        "tags":  "[\"护城河\", \"竞争优势\", \"定价权\", \"长期持有\"]",
+        "author_or_school":  "Warren Buffett / 伯克希尔哈撒韦",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\investing\\buffett-economic-moat.md"
+    },
+    {
+        "id":  "inv-009",
+        "title":  "达摩达兰 - 估值框架",
+        "topic":  "investing",
+        "tags":  "[\"DCF\", \"估值\", \"内在价值\", \"相对估值\"]",
+        "author_or_school":  "Aswath Damodaran / 纽约大学斯特恩商学院",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\investing\\damodaran-valuation-framework.md"
+    },
+    {
+        "id":  "inv-001",
+        "title":  "格雷厄姆 - 安全边际",
+        "topic":  "investing",
+        "tags":  "[\"安全边际\", \"内在价值\", \"价值投资\", \"下行保护\"]",
+        "author_or_school":  "Benjamin Graham / 价值投资学派",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\investing\\graham-margin-of-safety.md"
+    },
+    {
+        "id":  "inv-006",
+        "title":  "霍华德·马克斯 - 周期与风险第一",
+        "topic":  "investing",
+        "tags":  "[\"市场周期\", \"风险管理\", \"情绪钟摆\", \"第二层思维\"]",
+        "author_or_school":  "Howard Marks / 橡树资本",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\investing\\howard-marks-cycle-and-risk.md"
+    },
+    {
+        "id":  "inv-007",
+        "title":  "乔尔·格林布拉特 - 神奇公式",
+        "topic":  "investing",
+        "tags":  "[\"量化价值\", \"资本回报率\", \"盈利收益率\", \"系统化选股\"]",
+        "author_or_school":  "Joel Greenblatt / Gotham Capital",
+        "confidence":  "medium",
+        "path":  "data\\kb\\core\\models\\investing\\joel-greenblatt-magic-formula.md"
+    },
+    {
+        "id":  "inv-008",
+        "title":  "迈克尔·莫布森 - 期望值与概率思维",
+        "topic":  "investing",
+        "tags":  "[\"期望值\", \"概率思维\", \"市场预期\", \"决策质量\"]",
+        "author_or_school":  "Michael Mauboussin / 哥伦比亚商学院",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\investing\\mauboussin-expectation-and-probability.md"
+    },
+    {
+        "id":  "inv-003",
+        "title":  "芒格 - 反向思考",
+        "topic":  "investing",
+        "tags":  "[\"逆向思维\", \"认知偏差\", \"多元思维模型\", \"风险规避\"]",
+        "author_or_school":  "Charlie Munger / 伯克希尔哈撒韦",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\investing\\munger-inversion.md"
+    },
+    {
+        "id":  "inv-005",
+        "title":  "彼得·林奇 - 从生活中找公司",
+        "topic":  "investing",
+        "tags":  "[\"消费者洞察\", \"成长股\", \"十倍股\", \"生活观察\"]",
+        "author_or_school":  "Peter Lynch / 富达麦哲伦基金",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\investing\\peter-lynch-everyday-edge.md"
+    },
+    {
+        "id":  "inv-004",
+        "title":  "菲利普·费雪 - 质量成长股",
+        "topic":  "investing",
+        "tags":  "[\"成长股\", \"管理层质量\", \"定性分析\", \"长期持有\"]",
+        "author_or_school":  "Philip Fisher / 成长投资学派",
+        "confidence":  "high",
+        "path":  "data\\kb\\core\\models\\investing\\philip-fisher-quality-growth.md"
+    },
+    {
+        "id":  "inv-010",
+        "title":  "索罗斯 - 反身性",
+        "topic":  "investing",
+        "tags":  "[\"反身性\", \"市场泡沫\", \"趋势强化\", \"认知与现实\"]",
+        "author_or_school":  "George Soros / 量子基金",
+        "confidence":  "medium",
+        "path":  "data\\kb\\core\\models\\investing\\soros-reflexivity.md"
+    }
+]
